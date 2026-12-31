@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Aura
 
 A lightweight, native macOS menu bar app that turns whatever is playing in Spotify into a kinetic, ambient "now playing" display adapted to every song's album art.
@@ -44,3 +45,7 @@ This builds the release `x86_64` binary, generates the app icon, bundles `Aura.a
   - **Only on power adapter**: Restrict the idle screen saver to AC power (default ON).
   - **Launch at Login**
   - **Quit Aura**
+=======
+# aura-spotify-ambient-
+Lightweight native macOS menu bar app that turns your Spotify playback into an adaptive ambient display with album-art lighting, glass mini-player, and synced constellation lyrics.
+>>>>>>> f41a63372e33e0d60753679109d0354a090a5184
