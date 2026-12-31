@@ -1,0 +1,145 @@
+{
+  "": {
+    "dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/Aura.d",
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/Aura.o",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/primary.swiftdeps"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AppDelegate.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AppDelegate.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AppDelegate.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AuraApp.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AuraApp.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AuraApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AuraApp.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AuraApp.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AutoBehaviorCoordinator.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AutoBehaviorCoordinator.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AutoBehaviorCoordinator~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AutoBehaviorCoordinator.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AutoBehaviorCoordinator.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/PowerMonitor.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/PowerMonitor.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/PowerMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/PowerMonitor.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/PowerMonitor.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SettingsStore.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SettingsStore.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SettingsStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SettingsStore.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SettingsStore.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SuppressionChecker.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SuppressionChecker.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SuppressionChecker~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SuppressionChecker.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SuppressionChecker.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/HotKey/HotKeyManager.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/HotKeyManager.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/HotKeyManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/HotKeyManager.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/HotKeyManager.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/KineticLyricsView.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/KineticLyricsView.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/KineticLyricsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/KineticLyricsView.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/KineticLyricsView.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsModels.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsModels.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsModels~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsModels.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsModels.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsService.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsService.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsService~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsService.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsService.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MenuBar/MenuBarController.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MenuBarController.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MenuBarController~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MenuBarController.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MenuBarController.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerView.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerView.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerView.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerView.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerWindowController.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerWindowController.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerWindowController.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerWindowController.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/ArtworkCache.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkCache.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkCache~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkCache.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkCache.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/SpotifyService.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SpotifyService.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SpotifyService~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SpotifyService.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SpotifyService.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/TrackInfo.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/TrackInfo.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/TrackInfo~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/TrackInfo.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/TrackInfo.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/AmbientWindowController.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AmbientWindowController.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AmbientWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AmbientWindowController.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AmbientWindowController.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/ArtworkPalette.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkPalette.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkPalette~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkPalette.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkPalette.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/BackgroundRenderer.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/BackgroundRenderer.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/BackgroundRenderer~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/BackgroundRenderer.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/BackgroundRenderer.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayBackgroundView.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayBackgroundView.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayBackgroundView~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayBackgroundView.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayBackgroundView.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayClockView.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayClockView.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayClockView~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayClockView.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayClockView.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayMiniControls.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayMiniControls.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayMiniControls~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayMiniControls.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayMiniControls.dia"
+  },
+  "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/VisualEffectView.swift": {
+    "object": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/VisualEffectView.swift.o",
+    "swiftmodule": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/VisualEffectView~partial.swiftmodule",
+    "swift-dependencies": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/VisualEffectView.swiftdeps",
+    "diagnostics": "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/VisualEffectView.dia"
+  }
+}

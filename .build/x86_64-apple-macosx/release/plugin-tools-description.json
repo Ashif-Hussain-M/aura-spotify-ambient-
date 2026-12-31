@@ -1,0 +1,637 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.Aura-x86_64-apple-macosx-release.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/sources",
+      "importPath" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AuraApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AutoBehaviorCoordinator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/PowerMonitor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SettingsStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SuppressionChecker.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/HotKey/HotKeyManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/KineticLyricsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MenuBar/MenuBarController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/ArtworkCache.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/SpotifyService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/TrackInfo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/AmbientWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/ArtworkPalette.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/BackgroundRenderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayBackgroundView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayClockView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayMiniControls.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/VisualEffectView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "Aura",
+      "moduleOutputPath" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Modules/Aura.swiftmodule",
+      "objects" : [
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AppDelegate.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AuraApp.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AutoBehaviorCoordinator.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/PowerMonitor.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SettingsStore.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SuppressionChecker.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/HotKeyManager.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/KineticLyricsView.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsModels.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsService.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MenuBarController.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerView.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerWindowController.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkCache.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SpotifyService.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/TrackInfo.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AmbientWindowController.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkPalette.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/BackgroundRenderer.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayBackgroundView.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayClockView.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayMiniControls.swift.o",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/VisualEffectView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "x86_64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "12",
+        "-serialize-diagnostics",
+        "-O",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "Aura_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "aura"
+      ],
+      "outputFileMapPath" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AuraApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AutoBehaviorCoordinator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/PowerMonitor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SettingsStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SuppressionChecker.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/HotKeyManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/KineticLyricsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MenuBarController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerWindowController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkCache.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SpotifyService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/TrackInfo.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AmbientWindowController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkPalette.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/BackgroundRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayBackgroundView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayClockView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayMiniControls.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/VisualEffectView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Modules/Aura.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AppDelegate.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AuraApp.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AutoBehaviorCoordinator.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/PowerMonitor.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SettingsStore.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SuppressionChecker.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/HotKey/HotKeyManager.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/KineticLyricsView.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsModels.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsService.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MenuBar/MenuBarController.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerView.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerWindowController.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/ArtworkCache.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/SpotifyService.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/TrackInfo.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/AmbientWindowController.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/ArtworkPalette.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/BackgroundRenderer.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayBackgroundView.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayClockView.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayMiniControls.swift",
+        "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/VisualEffectView.swift"
+      ],
+      "tempsPath" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "Aura" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "Aura",
+      "-package-name",
+      "aura",
+      "-c",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AppDelegate.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AuraApp.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AutoBehaviorCoordinator.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/PowerMonitor.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SettingsStore.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SuppressionChecker.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/HotKey/HotKeyManager.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/KineticLyricsView.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsModels.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsService.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MenuBar/MenuBarController.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerView.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerWindowController.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/ArtworkCache.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/SpotifyService.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/TrackInfo.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/AmbientWindowController.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/ArtworkPalette.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/BackgroundRenderer.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayBackgroundView.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayClockView.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayMiniControls.swift",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/VisualEffectView.swift",
+      "-I",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Modules",
+      "-target",
+      "x86_64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "12",
+      "-serialize-diagnostics",
+      "-O",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "Aura_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "aura",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "Aura" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AuraApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/AutoBehaviorCoordinator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/PowerMonitor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SettingsStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/App/SuppressionChecker.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/HotKey/HotKeyManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/KineticLyricsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsModels.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Lyrics/LyricsService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MenuBar/MenuBarController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/MiniPlayer/MiniPlayerWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/ArtworkCache.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/SpotifyService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Spotify/TrackInfo.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/AmbientWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/ArtworkPalette.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/BackgroundRenderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayBackgroundView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayClockView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/OverlayMiniControls.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/Sources/Aura/Visuals/VisualEffectView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/sources"
+    },
+    "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AmbientWindowController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AppDelegate.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkCache.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/ArtworkPalette.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AuraApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/AutoBehaviorCoordinator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/BackgroundRenderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/HotKeyManager.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/KineticLyricsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsModels.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/LyricsService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MenuBarController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/MiniPlayerWindowController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayBackgroundView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayClockView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/OverlayMiniControls.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/PowerMonitor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SettingsStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SpotifyService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/SuppressionChecker.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/TrackInfo.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.build/VisualEffectView.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/Aura.product/Objects.LinkFileList"
+    },
+    "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/ashif/.gemini/antigravity/scratch/Aura/.build/x86_64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}
